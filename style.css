@@ -1,0 +1,362 @@
+@import url(https://fonts.googleapis.com/css2?family=Barlow:wght@100;200;300;400;500;600;800;900&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;800;900&display=swap);
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+
+body {
+  font-family: 'Barlow', sans-serif;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.headerWrapper{
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 75px;
+    width: 100%;
+    position: fixed;
+    z-index: 5;
+}
+.headerBtns{
+    display: flex;
+    gap: 14px;
+}
+.headBtn1:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+    transition: linear 200ms;
+}
+.headBtn2:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+    transition: linear 200ms;
+}
+.headBtn1:active{
+    transform: scale(0.9);
+    color: aqua;
+    cursor: pointer;
+    transition: linear 200ms;
+}
+.headBtn2:active{
+    transform: scale(0.9);
+    color: aqua;
+    cursor: pointer;
+    transition: linear 200ms;
+}
+.headBtn1,
+.headBtn2{
+    width: 106px;
+    height: 39px;
+    color: #000000;
+    border-radius: 5px;
+    margin-top: 32px;
+    
+    font-family: 'Barlow', sans-serif;
+    font-weight: 500;
+    font-style: medium;
+    font-size: 16px;
+    line-height: 100%;
+}
+.headerImg{
+    width: 251px;
+    height: 39px;
+}
+.headBtn1{
+    background-color: #FFFFFF;
+}
+.headBtn2{
+    background-color: #FF9900;
+    border: 1px;
+}
+.headerBars {
+  border: none;
+  background: transparent;
+  color: dodgerblue;
+  font-size: 22px;
+  display: none;
+}
+.section1{
+    display: flex;
+    align-items: center;
+   justify-content:  space-between;
+}
+.wraPPer{
+    padding: 66px 0px 0px 75px;
+    
+}
+.sectionItem {
+    width: 461px;
+    height: 169px;
+    font-size: 16px;
+    line-height: 28px;
+    letter-spacing: 2px;
+    color: #213BB0;
+    padding: 0px !important;
+    
+}
+.sectionItem h2{
+    font-weight: 800;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 20.5%;
+}
+.sectionItem span{
+    color: #D88407E5;
+}
+.sectionImg{
+    width: 700px;
+    height: 700px;
+    
+}
+/* 2 */
+.services{
+    display: flex;
+    position: relative;
+    justify-content: center;
+    width: 100%;
+    height: 531px;
+    padding:  auto;
+    padding-left: 0px !important;
+    background-color: #213BB0;
+    border-top-left-radius: 56px;
+    border-top-right-radius: 56px;
+}
+.services h2{
+    padding-top: 31px;
+    font-size: 40px;
+    color: #FFFFFF;
+    font-style: medium;
+    font-weight: 500;
+}
+.cards{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: absolute;
+    top: 103px;
+    gap: 39px;
+}
+.card:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+    transition: linear 200ms;
+}
+.card:active{
+    transform: scale(0.9);
+    color: aqua;
+    cursor: pointer;
+    transition: linear 200ms;
+}
+.card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    width: 346px;
+    height: 371px;
+    background-color: #FFFFFF;
+}
+.card h3{
+    font-size: 22px;
+      line-height: 28px;
+  /* qatorlar orasidagi joyni ochadi */
+    letter-spacing: 0.5px;
+    padding-top: 19px;
+}
+.card p{
+    font-size: 18px;
+    line-height: 100%;
+  /* qatorlar orasidagi joyni ochadi */
+    letter-spacing: 20.5%;
+    padding-top: 19px;
+}
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 215px;
+    margin: 215px 75px;
+    width: 100%;
+    height: 478px;
+    background-color: #213BB0 ;
+    position: relative;
+}
+.itemLogo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.itemLogo img {
+    display: flex;
+    position: absolute;
+    width: 60px;
+    height: 39px;
+    left: 76px;
+    top: 86px;
+    
+}
+.itemLogo h3{
+    display: flex;
+    position: absolute;
+    width: 181px;
+    height: 30px;
+    left: 146px;
+    top: 95px;
+    font-style: italic;
+    color: white;
+    font-size: 25px;
+    line-height: 100%;
+    font-weight: 800;
+
+}
+.itemLogo span{
+    color: #FF9A02;
+}
+.itemIcon{
+    display: flex;
+    position: absolute;
+    width: 126px;
+    height: 24px;
+    left: 83px;
+    top: 146px;
+    gap: 29px;
+    color: white;
+}
+.fa-brands,
+.fa-solid{
+    font-size: 24px;
+}
+.fa-brands:hover,
+.fa-solid:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+    transition: linear 200ms;
+}
+.fa-brands:active,
+.fa-solid:active{
+    transform: scale(0.9);
+    color: aqua;
+    cursor: pointer;
+    transition: linear 200ms;
+}
+.logo h2{
+    width: 280px;
+    height: 60px;
+    font-weight: 800;
+    font-size: 25px;
+    font-style: italic;
+    line-height: 100%;
+    letter-spacing: 0%;
+    font-family: 'Inter', sans-serif;
+    color: #FFFFFF;
+    position: absolute;
+    left: 79px;
+    top: 209px;
+}
+.support, 
+.smartCloud{
+    display: flex;
+    flex-direction: column;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-style: medium;
+    font-size: 20px;
+    line-height: 100%;
+    color: #FFFFFF;
+    gap: 28px;
+}
+.support{
+    position: absolute;
+    top:95px;
+    left: 452px;
+}
+.smartCloud{
+    position: absolute;
+    top: 95px;
+    left: 735px;
+}
+.support h3, 
+.smartCloud h3{
+    color: #8B8A8A;
+}
+.button{
+    width: 160px;
+    height: 49px;
+    background-color: #D88407E5;
+    font-weight: 500;
+    font-style: medium;
+    letter-spacing: 20.5%;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 95px;
+    left: 980px;
+}
+.button:hover{
+    transform: scale(1.1);
+    cursor: pointer;
+    transition: linear 200ms;
+}
+.button:active{
+    transform: scale(0.9);
+    color: aqua;
+    cursor: pointer;
+    transition: linear 200ms;
+}
+@media (max-width: 992px) {
+      .headerWrapper {
+    padding: 30px 0px;
+  }
+  .headerItems {
+    display: none;
+  }
+  .headrBtns {
+    display: none;
+  }
+  .headerBars {
+    display: block;
+  }
+  .section1{
+    width: 100%;
+    height: 100%;
+    flex-direction: column-reverse;
+  }
+  .services{
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    flex-direction: column-reverse;
+  }
+  .cards{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column-reverse;
+  }
+  .footer{
+    display: flex;
+    width: 100%;
+    height: 100%;
+  }
+  .support,
+  .smartCloud{
+    display: none;
+  }
+  .logo{
+    display: none;
+  }
+  .button{
+    display: none;
+  }
+
+
+}
